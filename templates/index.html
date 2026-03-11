@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Language Translator</title>
+
+<!-- Tailwind CDN -->
+<script src="https://cdn.tailwindcss.com"></script>
+
+</head>
+
+<body class="bg-gray-100 flex items-center justify-center min-h-screen">
+
+<div class="bg-white shadow-lg rounded-xl p-8 w-full max-w-xl">
+
+    <h1 class="text-2xl font-bold text-center text-gray-800 mb-6">
+        🌍 AI Language Translator
+    </h1>
+
+    <p class="text-center text-gray-500 mb-6">
+        Translate English to Hindi instantly
+    </p>
+
+    <form method="POST" class="space-y-4">
+
+        <textarea 
+            name="text"
+            rows="5"
+            placeholder="Enter English text here..."
+            required
+            class="w-full p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-400 focus:outline-none"
+        ></textarea>
+
+        <button 
+            type="submit"
+            class="w-full bg-blue-600 text-white py-2 rounded-lg hover:bg-blue-700 transition"
+        >
+            Translate
+        </button>
+
+    </form>
+
+    <div class="mt-6">
+
+        <h3 class="text-lg font-semibold text-gray-700 mb-2">
+            Translation Output
+        </h3>
+
+        <div class="bg-gray-50 border border-gray-200 p-4 rounded-lg min-h-[60px]">
+            {{ translated_text }}
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>
